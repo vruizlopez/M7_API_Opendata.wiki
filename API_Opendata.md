@@ -8,3 +8,5 @@ Tenemos las siguientes llamadas:
 ## codigoPostal
 
 ***
+Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, irían añadidos en el cuerpo de la petición:
+
