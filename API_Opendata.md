@@ -28,9 +28,9 @@ Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, i
 <th>Description</th>
 </tr>
 <tr>
-<td>cadena de cerca</td>
-<td>string</td>
-<td>Cadena de caràcters per la que buscar en els codis postal dels Punts </td>
+<td>numero</td>
+<td>integer</td>
+<td>Numero per la que buscar en els codis postal dels Punts </td>
 </tr>
 <tbody>
 </table>
