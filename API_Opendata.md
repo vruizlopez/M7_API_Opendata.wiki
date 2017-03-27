@@ -44,7 +44,7 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 <th colspan="3">Request</th>
 </tr>
 <tr>
-<th colspan="3">GET /api/barri/{barri}</th>
+<th colspan="3">GET /api/barrio/{barrio}</th>
 </tr>
 <tr>
 <th>Param</th>
@@ -58,3 +58,9 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 </tr>
 <tbody>
 </table>
+
+Per exemple, per buscar les dades del barri de Sants, podriem cercar pel string "Sants": 
+
+<pre>
+$ curl localhost:8000/api/barrio/Sants
+</pre>
