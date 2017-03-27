@@ -51,7 +51,7 @@ $ curl localhost:8000/api/codigoPostal/8005
 <th colspan="3">Request</th>
 </tr>
 <tr>
-<th colspan="3">GET /api/barrio/{barrio}</th>
+<th colspan="3">GET /api/barrio/{nombreBarrio}</th>
 </tr>
 <tr>
 <th>Param</th>
