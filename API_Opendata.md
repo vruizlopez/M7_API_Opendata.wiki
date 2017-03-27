@@ -1,5 +1,9 @@
 ¡Bienvenido a la wiki de M7_API_Opendata!
 
+Documentació de la API
+
+La API ens permet cercar uns índex dels punts dels vehicles electrics de Barcelona.
+
 Tenemos las siguientes llamadas:
 
    * /api/codigoPostal/{codigoPostal}
