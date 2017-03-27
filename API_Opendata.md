@@ -30,3 +30,5 @@ Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, i
 </tr>
 <tbody>
 </table>
+
+Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text): 
