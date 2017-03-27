@@ -13,7 +13,10 @@ Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, i
 <table>
 <tbody>
 <tr>
-<th colspan="3">GET</th>
+<th colspan="3">Request</th>
+</tr>
+<tr>
+<th colspan="3">GET /api/codigoPostal/{codigoPostal}</th>
 </tr>
 <tbody>
 </table>
