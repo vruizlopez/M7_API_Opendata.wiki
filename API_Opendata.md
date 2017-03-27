@@ -37,7 +37,7 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 $ curl localhost:8000/api/codigoPostal/8005
 </pre>
 
-## barri
+## barrio
 
 ***
 
