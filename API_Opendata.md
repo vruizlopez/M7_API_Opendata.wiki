@@ -7,7 +7,7 @@ La API ens permet cercar uns índex dels punts dels vehicles electrics de Barcel
 Tenemos las siguientes llamadas:
 
    * /api/codigoPostal/{codigoPostal}
-   * /api/barri/{barri}
+   * /api/barrio/{barrio}
 
 ## codigoPostal
 
