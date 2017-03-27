@@ -10,3 +10,10 @@ Tenemos las siguientes llamadas:
 ***
 Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, irían añadidos en el cuerpo de la petición:
 
+<table>
+<tbody>
+<tr>
+<th colspan="3">GET</th>
+</tr>
+<tbody>
+</table>
