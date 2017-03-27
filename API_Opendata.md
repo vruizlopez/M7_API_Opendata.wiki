@@ -32,3 +32,29 @@ Al ser una llamada GET, los parámetros tienen que ir a la URL. Si fuera POST, i
 </table>
 
 Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text): 
+
+
+## barri
+
+***
+
+<table>
+<tbody>
+<tr>
+<th colspan="3">Request</th>
+</tr>
+<tr>
+<th colspan="3">GET /api/barri/{barri}</th>
+</tr>
+<tr>
+<th>Param</th>
+<th>Values</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>cadena de cerca</td>
+<td>string</td>
+<td>Cadena de caràcters per la que buscar en els barris Punts </td>
+</tr>
+<tbody>
+</table>
